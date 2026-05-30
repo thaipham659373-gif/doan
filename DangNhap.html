@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng nhập - IT NEWS</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body class="login-page">
+    <div class="login-card">
+        <div class="login-logo-box">
+            <img src="img/_BD6DD999-9A91-4BE1-A6B4-7743946DBC4A_-removebg-preview.png" alt="IT News Logo" class="login-logo">
+            <p class="login-slogan">Giới trẻ, công nghệ và tương lai</p>
+        </div>
+        <h2 class="login-title">Đăng nhập</h2>
+        <form class="login-form" onsubmit="login(event)">
+            <div class="input-group">
+                <input type="text" id="username" placeholder="Tên tài khoản" required>
+            </div>
+            <div class="input-group">
+                <input type="password" id="password" placeholder="Mật khẩu" required>
+            </div>
+            <button type="submit" class="btn-login">Đăng nhập</button>
+        </form>
+    </div>
+    <script src="js/auth.js"></script>
+</body>
+</html>

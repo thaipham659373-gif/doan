@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Người Dùng</title>
+  <link rel="stylesheet" href="styles/TrangCaNhan.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+
+<body onload="showSection('taikhoan')">
+  <header>
+    <img src="images/Logo.png" alt="Logo" />
+  </header>
+
+  <main>
+    <!-- SIDEBAR - Dùng chung -->
+    <nav class="sidebar-menu">
+      <ul>
+        <li>
+          <a href="index.html">
+            <i class="fas fa-arrow-left"></i> Trở về
+          </a>
+        </li>
+
+        <li>
+          <a href="#" onclick="showSection('lichsu'); return false;">
+            <i class="fas fa-history"></i> Lịch sử
+          </a>
+        </li>
+
+        <li>
+          <a href="#" onclick="showSection('taikhoan'); return false;">
+            <i class="fas fa-user-circle"></i> Tài khoản
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- ===== SECTION: TÀI KHOẢN ===== -->
+    <section id="taikhoan" class="page-section active">
+      <article class="content-tai-khoan-nd">
+        <h1>Tài khoản</h1>
+
+        <!-- Thông tin cá nhân -->
+        <div class="ca-nhan">
+          <img src="images/{74813ADB-C6AB-4D59-9259-3F947E312511}.png" alt="Ảnh tài khoản" />
+          <div>
+            <p style="font-size: 20px">Triển Chiêu</p>
+            <p>Người dùng</p>
+            <p class="xacminh" style="display: none">
+              Đã xác minh
+            </p>
+          </div>
+        </div>
+
+        <div>
+          <section>
+            <h2>Thông tin cá nhân</h2>
+            <div class="info-list">
+              <div class="info-row">
+                <span>Họ tên</span>
+                <span>Triển Chiêu</span>
+              </div>
+              <div class="info-row">
+                <span>Email</span>
+                <span>trienchieu@gmail.com</span>
+              </div>
+              <div class="info-row">
+                <span>Vai trò</span>
+                <span>Người dùng</span>
+              </div>
+              <div class="info-row">
+                <span>Tham gia</span>
+                <span>02/03/2022</span>
+              </div>
+            </div>
+          </section>
+
+          <!-- Cài đặt -->
+          <section>
+            <h2>Cài đặt</h2>
+            <div>
+              <div class="setting-row">
+                <span>Đổi mật khẩu</span>
+                <span style="color: #b2b1f6; cursor: pointer" onclick="alert('Oh no,này khó quá thầy ơi!')">Cập
+                  nhật</span>
+              </div>
+              <div class="setting-row">
+                <span>Ảnh đại diện</span>
+                <span style="color: #b2b1f6; cursor: pointer" onclick="alert('Oh no,này khó quá thầy ơi!')">Tải ảnh
+                  lên</span>
+              </div>
+            </div>
+          </section>
+        </div>
+      </article>
+    </section>
+
+    <!-- ===== SECTION: LỊCH SỬ  ===== -->
+    <section id="lichsu" class="page-section">
+      <article class="content-lich-su">
+        <h1>Lịch sử đọc bài</h1>
+
+        <div class="lich-su-filter">
+          <input type="text" placeholder="Tìm kiếm bài viết" id="search-lichsu" onkeyup="filterLichSu()" />
+        </div>
+
+        <!-- Container list lịch sử -->
+        <div id="list-lichsu" class="article-list">
+          <div class="article-card" data-category="Thiết bị công nghệ">
+            <div class="article-info">
+              <h3 class="article-title">Top laptop AI đáng mua cho sinh viên công nghệ năm 2024</h3>
+              <p style="font-size:12px;color:#999;margin-bottom:8px">
+                <i class="fas fa-clock"></i> Đã đọc lúc: 2024-05-20 14:30:00
+              </p>
+              <p class="article-desc">So sánh hiệu năng, pin và khả năng chạy AI local của các dòng laptop mới nhất</p>
+              <span class="article-category" style="display:none">Thiết bị công nghệ</span>
+            </div>
+          </div>
+          <div class="article-card" data-category="Học thuật">
+            <div class="article-info">
+              <h3 class="article-title">Triết học phương Đông và tư duy học tập thời đại số</h3>
+              <p style="font-size:12px;color:#999;margin-bottom:8px">
+                <i class="fas fa-clock"></i> Đã đọc lúc: 2024-05-19 09:15:00
+              </p>
+              <p class="article-desc">Khám phá cách Nho gia, Đạo gia và Phật giáo ảnh hưởng đến tư duy hiện đại</p>
+              <span class="article-category" style="display:none">Học thuật</span>
+            </div>
+          </div>
+          <div class="article-card" data-category="Công nghệ">
+            <div class="article-info">
+              <h3 class="article-title">AI đang thay đổi ngành công nghệ như thế nào?</h3>
+              <p style="font-size:12px;color:#999;margin-bottom:8px">
+                <i class="fas fa-clock"></i> Đã đọc lúc: 2024-05-18 20:45:00
+              </p>
+              <p class="article-desc">Từ chatbot đến tự động hóa lập trình — xu hướng công nghệ nổi bật năm nay</p>
+              <span class="article-category" style="display:none">Công nghệ</span>
+            </div>
+          </div>
+          <div class="article-card" data-category="Công nghệ chính trị">
+            <div class="article-info">
+              <h3 class="article-title">Cuộc đua chip AI giữa Mỹ và Trung Quốc</h3>
+              <p style="font-size:12px;color:#999;margin-bottom:8px">
+                <i class="fas fa-clock"></i> Đã đọc lúc: 2024-05-16 12:00:00
+              </p>
+              <p class="article-desc">Các ông lớn công nghệ đang cạnh tranh ra sao trong thị trường bán dẫn toàn cầu?
+              </p>
+              <span class="article-category" style="display:none">Công nghệ chính trị</span>
+            </div>
+          </div>
+          <div class="article-card" data-category="Thị trường">
+            <div class="article-info">
+              <h3 class="article-title">Giá vàng và crypto biến động: Nhà đầu tư nên làm gì?</h3>
+              <p style="font-size:12px;color:#999;margin-bottom:8px">
+                <i class="fas fa-clock"></i> Đã đọc lúc: 2024-05-15 08:30:00
+              </p>
+              <p class="article-desc">Phân tích xu hướng thị trường tài chính và tâm lý FOMO của giới trẻ</p>
+              <span class="article-category" style="display:none">Thị trường</span>
+            </div>
+          </div>
+
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <!-- JAVASCRIPT ĐIỀU HƯỚNG -->
+  <script src="js/script.js"></script>
+</body>
+
+</html>
